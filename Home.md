@@ -1,4 +1,4 @@
-> Run :
+> Run in Bash for Windows :
 >
 > $ go get golang.org/x/tools/cmd/present
 >
